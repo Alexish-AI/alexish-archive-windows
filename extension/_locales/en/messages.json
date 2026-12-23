@@ -1,0 +1,203 @@
+{
+  "extensionName": {
+    "message": "Alexish AI · Chat Archive (preview)"
+  },
+  "extensionDescription": {
+    "message": "Local archive. Automatic requests to Claude and ChatGPT are disabled. Passive capture requires separate opt-in."
+  },
+  "actionTitle": {
+    "message": "Alexish AI · Configure archive"
+  },
+  "title": {
+    "message": "Connect to the archive"
+  },
+  "intro": {
+    "message": "Create a separate collector key with write access to the matching collection for each service. For Claude and ChatGPT, use the official export and import the ZIP into the archive. Automatic requests to these sites are disabled."
+  },
+  "origin": {
+    "message": "Extension origin"
+  },
+  "source": {
+    "message": "Service"
+  },
+  "address": {
+    "message": "Local archive address"
+  },
+  "key": {
+    "message": "Collector key"
+  },
+  "account": {
+    "message": "Account name in the archive"
+  },
+  "defaultAccount": {
+    "message": "Main"
+  },
+  "enabled": {
+    "message": "Save data received during normal site use (passive capture)"
+  },
+  "consent": {
+    "message": "I understand that the service has not confirmed permission for passive capture and may suspend my account. I am opting into this mode."
+  },
+  "initialHistory": {
+    "message": "Start collecting older history slowly"
+  },
+  "behavior": {
+    "message": "Automatic history collection, rereads, and file downloads are disabled for ChatGPT and Claude. Check the terms for other services before use. Collection pauses when a format is unrecognized. Coverage depends on the data available to the browser."
+  },
+  "save": {
+    "message": "Save connection"
+  },
+  "resume": {
+    "message": "Resume after checking the site"
+  },
+  "pair": {
+    "message": "Request archive connection"
+  },
+  "pairHint": {
+    "message": "Enter the archive address and account name, then request a connection. Open Connections in the archive and approve the services you want to use."
+  },
+  "localAddress": {
+    "message": "Enter the local archive address at http://127.0.0.1."
+  },
+  "accountRequired": {
+    "message": "Enter an account name."
+  },
+  "pairFailed": {
+    "message": "The archive rejected the request ($1)."
+  },
+  "pairPending": {
+    "message": "Waiting for approval in the archive under Connections."
+  },
+  "pairExpired": {
+    "message": "The connection request expired. Request a connection again."
+  },
+  "pairRejected": {
+    "message": "The connection was declined in the archive."
+  },
+  "pairReady": {
+    "message": "The connection is ready. Use the official export for Claude and ChatGPT. Passive capture is enabled separately in extension settings."
+  },
+  "consentRequired": {
+    "message": "Confirm the account suspension warning to enable passive capture. The official export works without passive capture."
+  },
+  "keyError": {
+    "message": "Check the key and add the extension origin to the archive settings."
+  },
+  "collectionDenied": {
+    "message": "The key does not allow access to the $1 collection."
+  },
+  "separateProfile": {
+    "message": "Use a separate browser profile for another account to keep saved queues separate."
+  },
+  "restrictedNotice": {
+    "message": "Automatic requests to $1 are disabled. Use the official export. Passive capture requires separate opt-in. The service has not confirmed permission and may suspend the account."
+  },
+  "sourceStatus": {
+    "message": "Service: $1"
+  },
+  "savedChats": {
+    "message": "Chats saved: $1 / $2 ($3)"
+  },
+  "enumerated": {
+    "message": "list checked"
+  },
+  "discovered": {
+    "message": "found so far"
+  },
+  "pendingFiles": {
+    "message": "Unconfirmed original files: $1"
+  },
+  "queued": {
+    "message": "Waiting to be sent to the archive: $1"
+  },
+  "noLimits": {
+    "message": "No restrictions"
+  },
+  "pausedUntil": {
+    "message": "Paused until $1"
+  },
+  "notStarted": {
+    "message": "Collection has not started for this service"
+  },
+  "networkError": {
+    "message": "Could not reach the local archive."
+  },
+  "browserCheck": {
+    "message": "The site requires a browser check"
+  },
+  "formatChanged": {
+    "message": "The source format changed and needs an updated adapter"
+  },
+  "accessCheck": {
+    "message": "Sign in or check access"
+  },
+  "unavailableChats": {
+    "message": "Some chats are unavailable at the source"
+  },
+  "rateLimited": {
+    "message": "Request rate limit"
+  },
+  "requestFailed": {
+    "message": "Request failed: $1"
+  },
+  "pauseActive": {
+    "message": "The source is still paused"
+  },
+  "historyUnverified": {
+    "message": "Initial history collection is unverified. Available new responses are saved as observations."
+  },
+  "accountChanged": {
+    "message": "The site account changed. Use a separate browser profile for the other account."
+  },
+  "captureStopped": {
+    "message": "$1: the account changed and new capture stopped"
+  },
+  "archiveHttp": {
+    "message": "Archive: HTTP $1"
+  },
+  "unknownSource": {
+    "message": "Unknown source"
+  },
+  "invalidChunk": {
+    "message": "Invalid file chunk"
+  },
+  "invalidFile": {
+    "message": "Invalid file"
+  },
+  "invalidStream": {
+    "message": "Invalid stream"
+  },
+  "lostChunk": {
+    "message": "A file chunk is missing from the queue"
+  },
+  "uploadOffset": {
+    "message": "The archive did not confirm the exact chunk offset"
+  },
+  "fileNotConfirmed": {
+    "message": "The archive did not confirm the file was saved"
+  },
+  "messageNotConfirmed": {
+    "message": "The archive did not confirm the messages were saved"
+  },
+  "noFileMetadata": {
+    "message": "File metadata is missing"
+  },
+  "fileTooLarge": {
+    "message": "File exceeds 4 GiB"
+  },
+  "shortFile": {
+    "message": "The site sent an incomplete file"
+  },
+  "missingAddress": {
+    "message": "File address is missing"
+  },
+  "incompleteStream": {
+    "message": "The stream could not be saved in full"
+  },
+  "incompleteXhr": {
+    "message": "The XMLHttpRequest response could not be saved in full"
+  },
+  "fallbackFormat": {
+    "message": "Could not process the response. Check the connection and service status."
+  }
+}

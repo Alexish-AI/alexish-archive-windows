@@ -1,0 +1,10 @@
+* text=auto eol=lf
+*.sql text eol=lf
+*.woff binary
+*.woff2 binary
+*.ttf binary
+*.png binary
+*.ico binary
+*.bcmap binary
+*.icc binary
+*.pfb binary

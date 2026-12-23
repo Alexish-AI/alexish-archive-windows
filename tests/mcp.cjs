@@ -1,0 +1,58 @@
+const fs=require('node:fs'),path=require('node:path'),assert=require('node:assert/strict'),{spawn}=require('node:child_process'),readline=require('node:readline');
+(async()=>{
+const root=path.resolve(process.argv[2]),exe=path.resolve(process.argv[3]),u=new URL(fs.readFileSync(path.join(root,'owner-open.url'),'utf8').split('\n').find(x=>x.startsWith('URL=')).slice(4).trim());
+let r=await fetch(u.origin+'/api/session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({token:u.hash.slice(7)})});const cookie=r.headers.get('set-cookie').split(';')[0];const headers={Cookie:cookie,'X-Archive-UI':'1','Content-Type':'application/json'};
+const cols=await(await fetch(u.origin+'/api/collections',{headers})).json(),cid=cols.find(c=>c.name==='ChatGPT').id;
+r=await fetch(u.origin+'/api/profiles',{method:'POST',headers,body:JSON.stringify({name:'MCP test',kind:'agent',readCollections:[cid],writeCollection:null})});const profile=await r.json();
+const chats=await(await fetch(u.origin+'/api/chats',{headers})).json(),closed=chats.find(c=>c.external_id==='ui-chat'&&!c.model_access);
+assert.ok(closed,'Expected the closed HTTP/UI fixture chat');
+const child=spawn(exe,['--mcp'],{windowsHide:true,env:{...process.env,ALEXISH_ARCHIVE_URL:u.origin,ALEXISH_ARCHIVE_TOKEN:profile.token},stdio:['pipe','pipe','pipe']});let seq=0;const waiters=new Map(),output=[];const lines=readline.createInterface({input:child.stdout});lines.on('line',line=>{const value=JSON.parse(line);output.push(value);const waiter=waiters.get(value.id);if(waiter){waiters.delete(value.id);waiter(value);}});child.stderr.on('data',()=>{});
+async function call(method,params){const id=++seq;const promise=new Promise((res,rej)=>{const timeout=setTimeout(()=>rej(Error('MCP timeout')),10000);waiters.set(id,value=>{clearTimeout(timeout);res(value);});});child.stdin.write(JSON.stringify({jsonrpc:'2.0',id,method,params})+'\n');return promise;}
+try{
+const init=await call('initialize',{protocolVersion:'2025-06-18',capabilities:{},clientInfo:{name:'test',version:'1'}});assert.equal(init.result.serverInfo.name,'alexish-archive');
+child.stdin.write(JSON.stringify({jsonrpc:'2.0',method:'notifications/initialized'})+'\n');const tools=await call('tools/list');assert.equal(tools.result.tools.length,12);assert.ok(!tools.result.tools.some(t=>/delete|edit|remove/.test(t.name)));
+const list=await call('tools/call',{name:'archive_chats',arguments:{}});assert.ok(!JSON.parse(list.result.content[0].text).some(item=>item.id===closed.id));
+const read=await call('tools/call',{name:'archive_chat',arguments:{id:closed.id}});assert.equal(read.result.isError,true);
+const search=await call('tools/call',{name:'archive_search',arguments:{query:'сервер'}});assert.ok(!JSON.parse(search.result.content[0].text).some(item=>item.chat_id===closed.id));
+const memories=await call('tools/call',{name:'archive_memory',arguments:{query:'MCP unavailable fixture 671',literal:true}});assert.equal(JSON.parse(memories.result.content[0].text).length,0);
+const projectResponse=await fetch(u.origin+'/api/workspace/projects',{method:'POST',headers,body:JSON.stringify({name:'MCP artificial project',description:'Owner-only description'})});
+assert.ok(projectResponse.ok); const project=(await projectResponse.json()).id;
+const roleHeaders={Authorization:'Bearer '+profile.token};
+const toolsCall=(name,args={})=>call('tools/call',{name,arguments:args});
+assert.equal(JSON.parse((await toolsCall('archive_projects')).result.content[0].text).length,0);
+assert.equal((await fetch(u.origin+'/api/agent/projects/'+project,{headers:roleHeaders})).status,404);
+assert.equal((await toolsCall('archive_project',{id:project})).result.isError,true);
+const links=await fetch(u.origin+'/api/workspace/projects/'+project+'/links',{method:'PUT',headers,body:JSON.stringify({items:[{entity:'chat',id:closed.id}],included:true})});
+assert.equal(links.status,204);
+const grantPath=u.origin+'/api/profiles/'+profile.id+'/projects';
+assert.equal((await fetch(grantPath,{method:'PUT',headers:{...roleHeaders,'Content-Type':'application/json'},body:JSON.stringify({projects:[project]})})).status,401);
+assert.equal((await fetch(grantPath,{method:'PUT',headers,body:JSON.stringify({projects:[project]})})).status,204);
+const reply=JSON.parse((await toolsCall('archive_project',{id:project})).result.content[0].text);
+assert.equal(reply.name,'MCP artificial project'); assert.equal(reply.description,undefined); assert.deepEqual(reply.items,[]);
+assert.equal((await fetch(grantPath,{method:'PUT',headers,body:JSON.stringify({projects:[]})})).status,204);
+assert.equal((await toolsCall('archive_project',{id:project})).result.isError,true);
+const libraryResponse=await fetch(u.origin+'/api/workspace/libraries',{method:'POST',headers,body:JSON.stringify({name:'MCP artificial library',kind:'dynamic',rule:{sources:['Synthetic source missing from this archive']}})});
+assert.ok(libraryResponse.ok); const library=(await libraryResponse.json()).id;
+assert.deepEqual(JSON.parse((await toolsCall('archive_libraries')).result.content[0].text),[]);
+assert.equal((await toolsCall('archive_library',{id:library})).result.isError,true);
+const libraryGrant=u.origin+'/api/profiles/'+profile.id+'/libraries';
+assert.equal((await fetch(libraryGrant,{method:'PUT',headers,body:JSON.stringify({libraries:[library]})})).status,204);
+const libraryReply=JSON.parse((await toolsCall('archive_library',{id:library})).result.content[0].text);
+assert.equal(libraryReply.name,'MCP artificial library'); assert.equal(libraryReply.rule,undefined); assert.deepEqual(libraryReply.items,[]);
+assert.equal((await fetch(libraryGrant,{method:'PUT',headers,body:JSON.stringify({libraries:[]})})).status,204);
+assert.equal((await toolsCall('archive_library',{id:library})).result.isError,true);
+const archived=await fetch(u.origin+'/api/workspace/archive',{method:'PUT',headers,body:JSON.stringify({items:[{entity:'chat',id:closed.id}],archived:true})});
+assert.equal(archived.status,204);
+assert.ok((await fetch(u.origin+'/api/chats/'+closed.id+'/access',{method:'POST',headers,body:JSON.stringify({allowed:true})})).ok);
+const ticketResponse=await fetch(u.origin+'/api/workspace/archive/chat/'+closed.id+'/tickets',{method:'POST',headers,body:JSON.stringify({profileId:profile.id,minutes:5})});
+assert.ok(ticketResponse.ok); const ticket=(await ticketResponse.json()).id;
+assert.equal((await toolsCall('archive_chat',{id:closed.id})).result.isError,true);
+const restoredChat=JSON.parse((await toolsCall('archive_redeem',{ticket})).result.content[0].text);
+assert.equal(restoredChat.data.id,closed.id);
+assert.equal((await toolsCall('archive_redeem',{ticket})).result.isError,true);
+const active=await fetch(u.origin+'/api/workspace/archive/chat/'+closed.id+'/tickets',{headers});
+assert.deepEqual(await active.json(),[]);
+console.log('PASS MCP initialization, project and library grants, and one-time archive read');
+fs.writeFileSync(path.join(root,'mcp-result.json'),JSON.stringify({passed:23},null,2));
+}finally{child.stdin.end();await new Promise(resolve=>child.once('exit',resolve));lines.close();}
+})().catch(e=>{console.error(e.message);process.exitCode=1;});

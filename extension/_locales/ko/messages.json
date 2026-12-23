@@ -1,0 +1,203 @@
+{
+  "extensionName": {
+    "message": "Alexish AI · 채팅 아카이브(미리 보기)"
+  },
+  "extensionDescription": {
+    "message": "로컬 아카이브입니다. Claude와 ChatGPT에 대한 자동 요청은 비활성화되어 있습니다. 수동적 캡처는 별도로 활성화해야 합니다."
+  },
+  "actionTitle": {
+    "message": "Alexish AI · 아카이브 설정"
+  },
+  "title": {
+    "message": "아카이브에 연결"
+  },
+  "intro": {
+    "message": "각 서비스에 맞는 컬렉션에 쓰기 권한이 있는 별도의 수집기 키를 만드세요. Claude와 ChatGPT는 공식 내보내기를 사용하고 ZIP을 아카이브로 가져오세요. 이 사이트들에 대한 자동 요청은 비활성화되어 있습니다."
+  },
+  "origin": {
+    "message": "확장 프로그램 출처"
+  },
+  "source": {
+    "message": "서비스"
+  },
+  "address": {
+    "message": "로컬 아카이브 주소"
+  },
+  "key": {
+    "message": "수집기 키"
+  },
+  "account": {
+    "message": "아카이브의 계정 이름"
+  },
+  "defaultAccount": {
+    "message": "기본"
+  },
+  "enabled": {
+    "message": "사이트의 일반적인 사용 중 받은 데이터 저장(수동적 캡처)"
+  },
+  "consent": {
+    "message": "서비스가 수동적 캡처를 허용했는지 확인하지 않았으며 계정이 정지될 수 있음을 이해합니다. 이 모드를 직접 활성화합니다."
+  },
+  "initialHistory": {
+    "message": "오래된 기록을 천천히 수집 시작"
+  },
+  "behavior": {
+    "message": "ChatGPT와 Claude에서는 자동 기록 수집, 다시 읽기, 파일 다운로드가 비활성화되어 있습니다. 다른 서비스를 사용하기 전에 약관을 확인하세요. 인식할 수 없는 형식이면 수집을 일시 중지합니다. 범위는 브라우저에서 사용할 수 있는 데이터에 따라 달라집니다."
+  },
+  "save": {
+    "message": "연결 저장"
+  },
+  "resume": {
+    "message": "사이트를 확인한 후 재개"
+  },
+  "pair": {
+    "message": "아카이브 연결 요청"
+  },
+  "pairHint": {
+    "message": "아카이브 주소와 계정 이름을 입력한 다음 연결을 요청하세요. 아카이브에서 연결을 열고 사용할 서비스를 승인하세요."
+  },
+  "localAddress": {
+    "message": "http://127.0.0.1의 로컬 아카이브 주소를 입력하세요."
+  },
+  "accountRequired": {
+    "message": "계정 이름을 입력하세요."
+  },
+  "pairFailed": {
+    "message": "아카이브가 요청을 거부했습니다($1)."
+  },
+  "pairPending": {
+    "message": "아카이브의 연결에서 승인을 기다리는 중입니다."
+  },
+  "pairExpired": {
+    "message": "연결 요청이 만료되었습니다. 연결을 다시 요청하세요."
+  },
+  "pairRejected": {
+    "message": "아카이브에서 연결이 거부되었습니다."
+  },
+  "pairReady": {
+    "message": "연결이 준비되었습니다. Claude와 ChatGPT는 공식 내보내기를 사용하세요. 수동적 캡처는 확장 프로그램 설정에서 별도로 활성화합니다."
+  },
+  "consentRequired": {
+    "message": "수동적 캡처를 활성화하려면 계정 정지 경고를 확인하세요. 공식 내보내기는 수동적 캡처 없이도 사용할 수 있습니다."
+  },
+  "keyError": {
+    "message": "키를 확인하고 확장 프로그램 출처를 아카이브 설정에 추가하세요."
+  },
+  "collectionDenied": {
+    "message": "이 키로는 컬렉션 $1에 접근할 수 없습니다."
+  },
+  "separateProfile": {
+    "message": "다른 계정에는 별도의 브라우저 프로필을 사용하여 저장된 대기열을 분리하세요."
+  },
+  "restrictedNotice": {
+    "message": "$1에 대한 자동 요청이 비활성화되었습니다. 공식 내보내기를 사용하세요. 수동적 캡처는 별도로 활성화해야 합니다. 서비스가 허용을 확인하지 않았으며 계정이 정지될 수 있습니다."
+  },
+  "sourceStatus": {
+    "message": "서비스: $1"
+  },
+  "savedChats": {
+    "message": "저장된 채팅: $1 / $2($3)"
+  },
+  "enumerated": {
+    "message": "목록 확인됨"
+  },
+  "discovered": {
+    "message": "지금까지 찾음"
+  },
+  "pendingFiles": {
+    "message": "확인되지 않은 원본 파일: $1"
+  },
+  "queued": {
+    "message": "아카이브로 보내기 대기 중: $1"
+  },
+  "noLimits": {
+    "message": "제한 없음"
+  },
+  "pausedUntil": {
+    "message": "$1까지 일시 중지"
+  },
+  "notStarted": {
+    "message": "이 서비스는 수집이 시작되지 않았습니다"
+  },
+  "networkError": {
+    "message": "로컬 아카이브에 연결할 수 없습니다."
+  },
+  "browserCheck": {
+    "message": "사이트에서 브라우저 확인을 요구합니다"
+  },
+  "formatChanged": {
+    "message": "원본 형식이 변경되어 어댑터 업데이트가 필요합니다"
+  },
+  "accessCheck": {
+    "message": "로그인하거나 접근 권한을 확인하세요"
+  },
+  "unavailableChats": {
+    "message": "원본에서 일부 채팅을 사용할 수 없습니다"
+  },
+  "rateLimited": {
+    "message": "요청 빈도 제한"
+  },
+  "requestFailed": {
+    "message": "요청 실패: $1"
+  },
+  "pauseActive": {
+    "message": "원본이 계속 일시 중지 상태입니다"
+  },
+  "historyUnverified": {
+    "message": "초기 기록 수집은 확인되지 않았습니다. 사용 가능한 새 응답은 관찰로 저장됩니다."
+  },
+  "accountChanged": {
+    "message": "사이트 계정이 변경되었습니다. 다른 계정에는 별도의 브라우저 프로필을 사용하세요."
+  },
+  "captureStopped": {
+    "message": "$1: 계정이 변경되어 새 캡처가 중지되었습니다"
+  },
+  "archiveHttp": {
+    "message": "아카이브: HTTP $1"
+  },
+  "unknownSource": {
+    "message": "알 수 없는 출처"
+  },
+  "invalidChunk": {
+    "message": "잘못된 파일 청크"
+  },
+  "invalidFile": {
+    "message": "잘못된 파일"
+  },
+  "invalidStream": {
+    "message": "잘못된 스트림"
+  },
+  "lostChunk": {
+    "message": "대기열에서 파일 청크가 누락되었습니다"
+  },
+  "uploadOffset": {
+    "message": "아카이브가 청크의 정확한 오프셋을 확인하지 않았습니다"
+  },
+  "fileNotConfirmed": {
+    "message": "아카이브가 파일 저장을 확인하지 않았습니다"
+  },
+  "messageNotConfirmed": {
+    "message": "아카이브가 메시지 저장을 확인하지 않았습니다"
+  },
+  "noFileMetadata": {
+    "message": "파일 메타데이터가 없습니다"
+  },
+  "fileTooLarge": {
+    "message": "파일이 4 GiB를 초과합니다"
+  },
+  "shortFile": {
+    "message": "사이트가 불완전한 파일을 보냈습니다"
+  },
+  "missingAddress": {
+    "message": "파일 주소가 없습니다"
+  },
+  "incompleteStream": {
+    "message": "스트림을 완전히 저장할 수 없었습니다"
+  },
+  "incompleteXhr": {
+    "message": "XMLHttpRequest 응답을 완전히 저장할 수 없었습니다"
+  },
+  "fallbackFormat": {
+    "message": "응답을 처리할 수 없습니다. 연결과 서비스 상태를 확인하세요."
+  }
+}

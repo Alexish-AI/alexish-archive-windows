@@ -1,0 +1,83 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+  <PropertyGroup>
+    <TargetFramework>net10.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ApplicationIcon>wwwroot/favicon.ico</ApplicationIcon>
+    <OutputType>WinExe</OutputType>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <Version>1.0.0</Version>
+    <AssemblyName>Alexish.Archive</AssemblyName>
+    <!-- Release artifacts must not embed the developer's checkout path. -->
+    <Deterministic>true</Deterministic>
+    <ContinuousIntegrationBuild>true</ContinuousIntegrationBuild>
+    <PathMap>$([System.IO.Path]::GetFullPath('$(MSBuildProjectDirectory)\..\..'))=/_/</PathMap>
+    <Authors>Alexish AI</Authors>
+    <PackageLicenseExpression>MIT</PackageLicenseExpression>
+    <EnableDefaultContentItems>true</EnableDefaultContentItems>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(IsolatedReview)' == 'true'">
+    <DefineConstants>$(DefineConstants);ISOLATED_REVIEW</DefineConstants>
+    <InformationalVersion>$(Version)+review</InformationalVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <FrameworkReference Include="Microsoft.WindowsDesktop.App.WPF" />
+    <InternalsVisibleTo Include="Integration" />
+    <PackageReference Include="Npgsql" Version="10.0.3" />
+    <PackageReference Include="SSH.NET" Version="2026.0.1" />
+    <EmbeddedResource Include="wwwroot/favicon.ico" LogicalName="Alexish.Archive.Icons.app.ico" />
+    <EmbeddedResource Include="Resources/Icons/tray-light.ico" LogicalName="Alexish.Archive.Icons.tray-light.ico" />
+    <EmbeddedResource Include="Resources/Icons/tray-dark.ico" LogicalName="Alexish.Archive.Icons.tray-dark.ico" />
+    <!-- WithCulture=false keeps native.<code>.json inside the main assembly; otherwise MSBuild treats the suffix as a satellite culture. -->
+    <EmbeddedResource Include="Localization/native.es.json" LogicalName="Alexish.Archive.Localization.native.es.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.de.json" LogicalName="Alexish.Archive.Localization.native.de.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.fr.json" LogicalName="Alexish.Archive.Localization.native.fr.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.pt-BR.json" LogicalName="Alexish.Archive.Localization.native.pt-BR.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.zh-CN.json" LogicalName="Alexish.Archive.Localization.native.zh-CN.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.ja.json" LogicalName="Alexish.Archive.Localization.native.ja.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.ko.json" LogicalName="Alexish.Archive.Localization.native.ko.json" WithCulture="false" />
+    <EmbeddedResource Include="Localization/native.ar.json" LogicalName="Alexish.Archive.Localization.native.ar.json" WithCulture="false" />
+    <Content Remove="Localization/native.*.json" />
+    <EmbeddedResource Include="Schema.sql" LogicalName="Alexish.Archive.Schema.sql" />
+    <EmbeddedResource Include="Migration2.sql" LogicalName="Alexish.Archive.Migration2.sql" />
+    <EmbeddedResource Include="Migration3.sql" LogicalName="Alexish.Archive.Migration3.sql" />
+    <EmbeddedResource Include="Migration4.sql" LogicalName="Alexish.Archive.Migration4.sql" />
+    <EmbeddedResource Include="Migration5.sql" LogicalName="Alexish.Archive.Migration5.sql" />
+    <EmbeddedResource Include="Migration6.sql" LogicalName="Alexish.Archive.Migration6.sql" />
+    <EmbeddedResource Include="Migration7.sql" LogicalName="Alexish.Archive.Migration7.sql" />
+    <EmbeddedResource Include="Migration8.sql" LogicalName="Alexish.Archive.Migration8.sql" />
+    <EmbeddedResource Include="Migration9.sql" LogicalName="Alexish.Archive.Migration9.sql" />
+    <EmbeddedResource Include="Migration10.sql" LogicalName="Alexish.Archive.Migration10.sql" />
+    <EmbeddedResource Include="Migration11.sql" LogicalName="Alexish.Archive.Migration11.sql" />
+    <EmbeddedResource Include="Migration12.sql" LogicalName="Alexish.Archive.Migration12.sql" />
+    <EmbeddedResource Include="Migration13.sql" LogicalName="Alexish.Archive.Migration13.sql" />
+    <EmbeddedResource Include="Migration14.sql" LogicalName="Alexish.Archive.Migration14.sql" />
+    <EmbeddedResource Include="Migration15.sql" LogicalName="Alexish.Archive.Migration15.sql" />
+    <EmbeddedResource Include="Migration16.sql" LogicalName="Alexish.Archive.Migration16.sql" />
+    <EmbeddedResource Include="Migration17.sql" LogicalName="Alexish.Archive.Migration17.sql" />
+    <EmbeddedResource Include="Migration18.sql" LogicalName="Alexish.Archive.Migration18.sql" />
+    <EmbeddedResource Include="Migration19.sql" LogicalName="Alexish.Archive.Migration19.sql" />
+    <EmbeddedResource Include="Migration20.sql" LogicalName="Alexish.Archive.Migration20.sql" />
+    <EmbeddedResource Include="Migration21.sql" LogicalName="Alexish.Archive.Migration21.sql" />
+    <EmbeddedResource Include="Migration22.sql" LogicalName="Alexish.Archive.Migration22.sql" />
+    <EmbeddedResource Include="Migration23.sql" LogicalName="Alexish.Archive.Migration23.sql" />
+    <EmbeddedResource Include="Migration24.sql" LogicalName="Alexish.Archive.Migration24.sql" />
+    <EmbeddedResource Include="Migration25.sql" LogicalName="Alexish.Archive.Migration25.sql" />
+    <EmbeddedResource Include="Migration26.sql" LogicalName="Alexish.Archive.Migration26.sql" />
+    <EmbeddedResource Include="Migration27.sql" LogicalName="Alexish.Archive.Migration27.sql" />
+    <EmbeddedResource Include="Migration28.sql" LogicalName="Alexish.Archive.Migration28.sql" />
+    <EmbeddedResource Include="Migration29.sql" LogicalName="Alexish.Archive.Migration29.sql" />
+    <EmbeddedResource Include="Migration30.sql" LogicalName="Alexish.Archive.Migration30.sql" />
+    <EmbeddedResource Include="Migration31.sql" LogicalName="Alexish.Archive.Migration31.sql" />
+    <EmbeddedResource Include="Migration32.sql" LogicalName="Alexish.Archive.Migration32.sql" />
+    <EmbeddedResource Include="Migration33.sql" LogicalName="Alexish.Archive.Migration33.sql" />
+    <EmbeddedResource Include="Migration34.sql" LogicalName="Alexish.Archive.Migration34.sql" />
+    <EmbeddedResource Include="Migration35.sql" LogicalName="Alexish.Archive.Migration35.sql" />
+    <EmbeddedResource Include="Migration36.sql" LogicalName="Alexish.Archive.Migration36.sql" />
+    <Content Update="wwwroot/**" CopyToOutputDirectory="PreserveNewest" />
+    <Content Include="../../RELEASE-NOTES.md" Link="RELEASE-NOTES.md" CopyToOutputDirectory="PreserveNewest" CopyToPublishDirectory="PreserveNewest" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Update="Resources/Icons/02E/**" CopyToOutputDirectory="Never" CopyToPublishDirectory="Never" />
+  </ItemGroup>
+</Project>

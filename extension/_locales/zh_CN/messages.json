@@ -1,0 +1,203 @@
+{
+  "extensionName": {
+    "message": "Alexish AI · 聊天归档（预览版）"
+  },
+  "extensionDescription": {
+    "message": "本地归档。已停用对 Claude 和 ChatGPT 的自动请求。被动捕获需单独启用。"
+  },
+  "actionTitle": {
+    "message": "Alexish AI · 配置归档"
+  },
+  "title": {
+    "message": "连接归档"
+  },
+  "intro": {
+    "message": "为每个服务单独创建一个收集器密钥，并授予对应集合的写入权限。对于 Claude 和 ChatGPT，请使用官方导出，并将 ZIP 导入归档。已停用对这些网站的自动请求。"
+  },
+  "origin": {
+    "message": "扩展来源"
+  },
+  "source": {
+    "message": "服务"
+  },
+  "address": {
+    "message": "本地归档地址"
+  },
+  "key": {
+    "message": "收集器密钥"
+  },
+  "account": {
+    "message": "归档中的账户名称"
+  },
+  "defaultAccount": {
+    "message": "主账户"
+  },
+  "enabled": {
+    "message": "保存在网站正常使用期间收到的数据（被动捕获）"
+  },
+  "consent": {
+    "message": "我明白该服务尚未确认允许被动捕获，且我的账户可能被暂停。我自愿启用此模式。"
+  },
+  "initialHistory": {
+    "message": "开始缓慢收集较早的历史记录"
+  },
+  "behavior": {
+    "message": "ChatGPT 和 Claude 已停用自动历史收集、重新读取和文件下载。使用其他服务前请先查看其条款。遇到无法识别的格式时会暂停收集。覆盖范围取决于浏览器可获得的数据。"
+  },
+  "save": {
+    "message": "保存连接"
+  },
+  "resume": {
+    "message": "检查网站后恢复"
+  },
+  "pair": {
+    "message": "请求连接归档"
+  },
+  "pairHint": {
+    "message": "输入归档地址和账户名称，然后请求连接。在归档中打开“连接”并批准要使用的服务。"
+  },
+  "localAddress": {
+    "message": "请输入位于 http://127.0.0.1 的本地归档地址。"
+  },
+  "accountRequired": {
+    "message": "请输入账户名称。"
+  },
+  "pairFailed": {
+    "message": "归档拒绝了请求（$1）。"
+  },
+  "pairPending": {
+    "message": "正在等待归档在“连接”中批准。"
+  },
+  "pairExpired": {
+    "message": "连接请求已过期。请重新请求连接。"
+  },
+  "pairRejected": {
+    "message": "归档已拒绝该连接。"
+  },
+  "pairReady": {
+    "message": "连接已就绪。对于 Claude 和 ChatGPT，请使用官方导出。被动捕获需在扩展设置中单独启用。"
+  },
+  "consentRequired": {
+    "message": "请确认账户暂停警告以启用被动捕获。官方导出无需被动捕获即可使用。"
+  },
+  "keyError": {
+    "message": "请检查密钥，并将扩展来源添加到归档设置中。"
+  },
+  "collectionDenied": {
+    "message": "该密钥无权访问集合 $1。"
+  },
+  "separateProfile": {
+    "message": "为其他账户使用单独的浏览器配置文件，以免保存的队列混在一起。"
+  },
+  "restrictedNotice": {
+    "message": "已停用对 $1 的自动请求。请使用官方导出。被动捕获需单独启用。该服务尚未确认许可，账户可能被暂停。"
+  },
+  "sourceStatus": {
+    "message": "服务：$1"
+  },
+  "savedChats": {
+    "message": "已保存的对话：$1 / $2（$3）"
+  },
+  "enumerated": {
+    "message": "列表已检查"
+  },
+  "discovered": {
+    "message": "目前已找到"
+  },
+  "pendingFiles": {
+    "message": "未确认的原始文件：$1"
+  },
+  "queued": {
+    "message": "等待发送到归档：$1"
+  },
+  "noLimits": {
+    "message": "无限制"
+  },
+  "pausedUntil": {
+    "message": "暂停至 $1"
+  },
+  "notStarted": {
+    "message": "此服务尚未开始收集"
+  },
+  "networkError": {
+    "message": "无法连接到本地归档。"
+  },
+  "browserCheck": {
+    "message": "网站要求进行浏览器验证"
+  },
+  "formatChanged": {
+    "message": "来源格式已更改，需要更新适配器"
+  },
+  "accessCheck": {
+    "message": "请登录或检查访问权限"
+  },
+  "unavailableChats": {
+    "message": "来源中部分对话不可用"
+  },
+  "rateLimited": {
+    "message": "请求频率受限"
+  },
+  "requestFailed": {
+    "message": "请求失败：$1"
+  },
+  "pauseActive": {
+    "message": "来源仍处于暂停状态"
+  },
+  "historyUnverified": {
+    "message": "初始历史收集尚未验证。可用的新回复将保存为观察记录。"
+  },
+  "accountChanged": {
+    "message": "网站账户已更改。请为其他账户使用单独的浏览器配置文件。"
+  },
+  "captureStopped": {
+    "message": "$1：账户已更改，新的捕获已停止"
+  },
+  "archiveHttp": {
+    "message": "归档：HTTP $1"
+  },
+  "unknownSource": {
+    "message": "未知来源"
+  },
+  "invalidChunk": {
+    "message": "无效的文件分块"
+  },
+  "invalidFile": {
+    "message": "无效的文件"
+  },
+  "invalidStream": {
+    "message": "无效的流"
+  },
+  "lostChunk": {
+    "message": "队列中缺少一个文件分块"
+  },
+  "uploadOffset": {
+    "message": "归档未确认分块的精确偏移量"
+  },
+  "fileNotConfirmed": {
+    "message": "归档未确认文件已保存"
+  },
+  "messageNotConfirmed": {
+    "message": "归档未确认消息已保存"
+  },
+  "noFileMetadata": {
+    "message": "缺少文件元数据"
+  },
+  "fileTooLarge": {
+    "message": "文件超过 4 GiB"
+  },
+  "shortFile": {
+    "message": "网站发送了不完整的文件"
+  },
+  "missingAddress": {
+    "message": "缺少文件地址"
+  },
+  "incompleteStream": {
+    "message": "无法完整保存该流"
+  },
+  "incompleteXhr": {
+    "message": "无法完整保存 XMLHttpRequest 响应"
+  },
+  "fallbackFormat": {
+    "message": "无法处理响应。请检查连接和服务状态。"
+  }
+}

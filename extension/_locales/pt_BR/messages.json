@@ -1,0 +1,203 @@
+{
+  "extensionName": {
+    "message": "Alexish AI · Arquivo de conversas (prévia)"
+  },
+  "extensionDescription": {
+    "message": "Arquivo local. As solicitações automáticas para Claude e ChatGPT estão desativadas. A captura passiva exige ativação separada."
+  },
+  "actionTitle": {
+    "message": "Alexish AI · Configurar arquivo"
+  },
+  "title": {
+    "message": "Conectar ao arquivo"
+  },
+  "intro": {
+    "message": "Crie uma chave de coletor separada com permissão de escrita na coleção correspondente para cada serviço. Para Claude e ChatGPT, use a exportação oficial e importe o ZIP no arquivo. As solicitações automáticas para esses sites estão desativadas."
+  },
+  "origin": {
+    "message": "Origem da extensão"
+  },
+  "source": {
+    "message": "Serviço"
+  },
+  "address": {
+    "message": "Endereço do arquivo local"
+  },
+  "key": {
+    "message": "Chave do coletor"
+  },
+  "account": {
+    "message": "Nome da conta no arquivo"
+  },
+  "defaultAccount": {
+    "message": "Principal"
+  },
+  "enabled": {
+    "message": "Salvar os dados recebidos durante o uso normal do site (captura passiva)"
+  },
+  "consent": {
+    "message": "Entendo que o serviço não confirmou permissão para captura passiva e pode suspender minha conta. Estou ativando esse modo por vontade própria."
+  },
+  "initialHistory": {
+    "message": "Começar a coletar o histórico antigo lentamente"
+  },
+  "behavior": {
+    "message": "A coleta automática do histórico, a releitura e o download de arquivos estão desativados para ChatGPT e Claude. Verifique os termos dos outros serviços antes de usar. A coleta pausa quando um formato não é reconhecido. A cobertura depende dos dados disponíveis no navegador."
+  },
+  "save": {
+    "message": "Salvar conexão"
+  },
+  "resume": {
+    "message": "Retomar após verificar o site"
+  },
+  "pair": {
+    "message": "Solicitar conexão com o arquivo"
+  },
+  "pairHint": {
+    "message": "Informe o endereço do arquivo e o nome da conta e solicite a conexão. Abra Conexões no arquivo e aprove os serviços que deseja usar."
+  },
+  "localAddress": {
+    "message": "Informe o endereço local do arquivo em http://127.0.0.1."
+  },
+  "accountRequired": {
+    "message": "Informe um nome de conta."
+  },
+  "pairFailed": {
+    "message": "O arquivo rejeitou a solicitação ($1)."
+  },
+  "pairPending": {
+    "message": "Aguardando aprovação no arquivo em Conexões."
+  },
+  "pairExpired": {
+    "message": "A solicitação de conexão expirou. Solicite a conexão novamente."
+  },
+  "pairRejected": {
+    "message": "A conexão foi recusada no arquivo."
+  },
+  "pairReady": {
+    "message": "A conexão está pronta. Use a exportação oficial para Claude e ChatGPT. A captura passiva é ativada separadamente nas configurações da extensão."
+  },
+  "consentRequired": {
+    "message": "Confirme o aviso de suspensão da conta para ativar a captura passiva. A exportação oficial funciona sem captura passiva."
+  },
+  "keyError": {
+    "message": "Verifique a chave e adicione a origem da extensão às configurações do arquivo."
+  },
+  "collectionDenied": {
+    "message": "A chave não permite acessar a coleção $1."
+  },
+  "separateProfile": {
+    "message": "Use um perfil de navegador separado para outra conta e manter as filas salvas separadas."
+  },
+  "restrictedNotice": {
+    "message": "As solicitações automáticas para $1 estão desativadas. Use a exportação oficial. A captura passiva exige ativação separada. O serviço não confirmou a permissão e pode suspender a conta."
+  },
+  "sourceStatus": {
+    "message": "Serviço: $1"
+  },
+  "savedChats": {
+    "message": "Conversas salvas: $1 / $2 ($3)"
+  },
+  "enumerated": {
+    "message": "lista verificada"
+  },
+  "discovered": {
+    "message": "encontrados até agora"
+  },
+  "pendingFiles": {
+    "message": "Arquivos originais não confirmados: $1"
+  },
+  "queued": {
+    "message": "Aguardando envio ao arquivo: $1"
+  },
+  "noLimits": {
+    "message": "Sem restrições"
+  },
+  "pausedUntil": {
+    "message": "Pausado até $1"
+  },
+  "notStarted": {
+    "message": "A coleta não foi iniciada para este serviço"
+  },
+  "networkError": {
+    "message": "Não foi possível conectar ao arquivo local."
+  },
+  "browserCheck": {
+    "message": "O site exige uma verificação do navegador"
+  },
+  "formatChanged": {
+    "message": "O formato de origem mudou e precisa de um adaptador atualizado"
+  },
+  "accessCheck": {
+    "message": "Entre ou verifique o acesso"
+  },
+  "unavailableChats": {
+    "message": "Algumas conversas não estão disponíveis na origem"
+  },
+  "rateLimited": {
+    "message": "Limite de taxa de solicitações"
+  },
+  "requestFailed": {
+    "message": "A solicitação falhou: $1"
+  },
+  "pauseActive": {
+    "message": "A origem ainda está pausada"
+  },
+  "historyUnverified": {
+    "message": "A coleta inicial do histórico não foi verificada. As novas respostas disponíveis são salvas como observações."
+  },
+  "accountChanged": {
+    "message": "A conta do site mudou. Use um perfil de navegador separado para a outra conta."
+  },
+  "captureStopped": {
+    "message": "$1: a conta mudou e a nova captura foi interrompida"
+  },
+  "archiveHttp": {
+    "message": "Arquivo: HTTP $1"
+  },
+  "unknownSource": {
+    "message": "Origem desconhecida"
+  },
+  "invalidChunk": {
+    "message": "Fragmento de arquivo inválido"
+  },
+  "invalidFile": {
+    "message": "Arquivo inválido"
+  },
+  "invalidStream": {
+    "message": "Fluxo inválido"
+  },
+  "lostChunk": {
+    "message": "Falta um fragmento de arquivo na fila"
+  },
+  "uploadOffset": {
+    "message": "O arquivo não confirmou o deslocamento exato do fragmento"
+  },
+  "fileNotConfirmed": {
+    "message": "O arquivo não confirmou que o arquivo foi salvo"
+  },
+  "messageNotConfirmed": {
+    "message": "O arquivo não confirmou que as mensagens foram salvas"
+  },
+  "noFileMetadata": {
+    "message": "Metadados do arquivo ausentes"
+  },
+  "fileTooLarge": {
+    "message": "O arquivo excede 4 GiB"
+  },
+  "shortFile": {
+    "message": "O site enviou um arquivo incompleto"
+  },
+  "missingAddress": {
+    "message": "O endereço do arquivo está ausente"
+  },
+  "incompleteStream": {
+    "message": "O fluxo não pôde ser salvo por completo"
+  },
+  "incompleteXhr": {
+    "message": "A resposta XMLHttpRequest não pôde ser salva por completo"
+  },
+  "fallbackFormat": {
+    "message": "Não foi possível processar a resposta. Verifique a conexão e o status do serviço."
+  }
+}

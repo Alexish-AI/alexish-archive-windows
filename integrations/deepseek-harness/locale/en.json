@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Alexish Archive sync",
+    "description": "Saves DeepSeek Harness sessions, tool activity, technical events and attachments to a local Alexish Archive and connects the archive's existing MCP bridge for search, chats, projects, libraries and long-term memory. Configure in Settings → Alexish Archive. Session data goes only to the archive address you enter; tokens stay in the Harness credential store. Existing sessions are imported on the first connection, and a missing attachment pauses that session rather than silently dropping it. Requires a DSH profile with the MCP manager mounted."
+  }
+}

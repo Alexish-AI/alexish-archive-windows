@@ -1,0 +1,203 @@
+{
+  "extensionName": {
+    "message": "Alexish AI · チャットアーカイブ（プレビュー）"
+  },
+  "extensionDescription": {
+    "message": "ローカルアーカイブ。Claude と ChatGPT への自動リクエストは無効です。パッシブキャプチャには個別の有効化が必要です。"
+  },
+  "actionTitle": {
+    "message": "Alexish AI · アーカイブを設定"
+  },
+  "title": {
+    "message": "アーカイブに接続"
+  },
+  "intro": {
+    "message": "サービスごとに、対応するコレクションへの書き込み権限を持つ専用のコレクターキーを作成してください。Claude と ChatGPT には公式エクスポートを使用し、ZIP をアーカイブにインポートしてください。これらのサイトへの自動リクエストは無効です。"
+  },
+  "origin": {
+    "message": "拡張機能のオリジン"
+  },
+  "source": {
+    "message": "サービス"
+  },
+  "address": {
+    "message": "ローカルアーカイブのアドレス"
+  },
+  "key": {
+    "message": "コレクターキー"
+  },
+  "account": {
+    "message": "アーカイブでのアカウント名"
+  },
+  "defaultAccount": {
+    "message": "メイン"
+  },
+  "enabled": {
+    "message": "サイトの通常利用中に受け取ったデータを保存する（パッシブキャプチャ）"
+  },
+  "consent": {
+    "message": "サービスがパッシブキャプチャを許可したことを確認しておらず、アカウントが停止される可能性があることを理解しています。このモードを自ら有効にします。"
+  },
+  "initialHistory": {
+    "message": "古い履歴をゆっくり収集する"
+  },
+  "behavior": {
+    "message": "ChatGPT と Claude では、自動の履歴収集、再読み込み、ファイルのダウンロードは無効です。他のサービスを使う前に規約を確認してください。未対応の形式では収集を一時停止します。取得範囲はブラウザーで利用できるデータによって異なります。"
+  },
+  "save": {
+    "message": "接続を保存"
+  },
+  "resume": {
+    "message": "サイトを確認してから再開"
+  },
+  "pair": {
+    "message": "アーカイブ接続をリクエスト"
+  },
+  "pairHint": {
+    "message": "アーカイブのアドレスとアカウント名を入力して接続をリクエストしてください。アーカイブの「接続」を開き、使うサービスを承認してください。"
+  },
+  "localAddress": {
+    "message": "http://127.0.0.1 のローカルアーカイブのアドレスを入力してください。"
+  },
+  "accountRequired": {
+    "message": "アカウント名を入力してください。"
+  },
+  "pairFailed": {
+    "message": "アーカイブがリクエストを拒否しました（$1）。"
+  },
+  "pairPending": {
+    "message": "アーカイブの「接続」で承認を待っています。"
+  },
+  "pairExpired": {
+    "message": "接続リクエストの期限が切れました。もう一度リクエストしてください。"
+  },
+  "pairRejected": {
+    "message": "接続はアーカイブで拒否されました。"
+  },
+  "pairReady": {
+    "message": "接続の準備ができました。Claude と ChatGPT には公式エクスポートを使用してください。パッシブキャプチャは拡張機能の設定で個別に有効にします。"
+  },
+  "consentRequired": {
+    "message": "パッシブキャプチャを有効にするには、アカウント停止の警告を確認してください。公式エクスポートはパッシブキャプチャなしで使えます。"
+  },
+  "keyError": {
+    "message": "キーを確認し、拡張機能のオリジンをアーカイブ設定に追加してください。"
+  },
+  "collectionDenied": {
+    "message": "このキーではコレクション $1 にアクセスできません。"
+  },
+  "separateProfile": {
+    "message": "別のアカウントには別のブラウザープロファイルを使い、保存済みのキューを分けてください。"
+  },
+  "restrictedNotice": {
+    "message": "$1 への自動リクエストは無効です。公式エクスポートを使用してください。パッシブキャプチャには個別の有効化が必要です。サービスは許可を確認しておらず、アカウントが停止される可能性があります。"
+  },
+  "sourceStatus": {
+    "message": "サービス：$1"
+  },
+  "savedChats": {
+    "message": "保存したチャット：$1 / $2（$3）"
+  },
+  "enumerated": {
+    "message": "一覧を確認済み"
+  },
+  "discovered": {
+    "message": "これまでに見つかった数"
+  },
+  "pendingFiles": {
+    "message": "未確認の元ファイル：$1"
+  },
+  "queued": {
+    "message": "アーカイブへの送信待ち：$1"
+  },
+  "noLimits": {
+    "message": "制限なし"
+  },
+  "pausedUntil": {
+    "message": "$1 まで一時停止"
+  },
+  "notStarted": {
+    "message": "このサービスでは収集を開始していません"
+  },
+  "networkError": {
+    "message": "ローカルアーカイブに接続できませんでした。"
+  },
+  "browserCheck": {
+    "message": "サイトがブラウザー確認を要求しています"
+  },
+  "formatChanged": {
+    "message": "ソース形式が変わり、アダプターの更新が必要です"
+  },
+  "accessCheck": {
+    "message": "サインインするかアクセスを確認してください"
+  },
+  "unavailableChats": {
+    "message": "ソースで一部のチャットを利用できません"
+  },
+  "rateLimited": {
+    "message": "リクエスト頻度の制限"
+  },
+  "requestFailed": {
+    "message": "リクエストに失敗しました：$1"
+  },
+  "pauseActive": {
+    "message": "ソースは一時停止したままです"
+  },
+  "historyUnverified": {
+    "message": "初回の履歴収集は未確認です。利用可能な新しい応答は観測として保存されます。"
+  },
+  "accountChanged": {
+    "message": "サイトのアカウントが変更されました。別のアカウントには別のブラウザープロファイルを使用してください。"
+  },
+  "captureStopped": {
+    "message": "$1：アカウントが変更されたため、新しいキャプチャを停止しました"
+  },
+  "archiveHttp": {
+    "message": "アーカイブ：HTTP $1"
+  },
+  "unknownSource": {
+    "message": "不明なソース"
+  },
+  "invalidChunk": {
+    "message": "無効なファイルチャンク"
+  },
+  "invalidFile": {
+    "message": "無効なファイル"
+  },
+  "invalidStream": {
+    "message": "無効なストリーム"
+  },
+  "lostChunk": {
+    "message": "キューにファイルチャンクがありません"
+  },
+  "uploadOffset": {
+    "message": "アーカイブがチャンクの正確なオフセットを確認しませんでした"
+  },
+  "fileNotConfirmed": {
+    "message": "アーカイブがファイルの保存を確認しませんでした"
+  },
+  "messageNotConfirmed": {
+    "message": "アーカイブがメッセージの保存を確認しませんでした"
+  },
+  "noFileMetadata": {
+    "message": "ファイルのメタデータがありません"
+  },
+  "fileTooLarge": {
+    "message": "ファイルが 4 GiB を超えています"
+  },
+  "shortFile": {
+    "message": "サイトが不完全なファイルを送信しました"
+  },
+  "missingAddress": {
+    "message": "ファイルのアドレスがありません"
+  },
+  "incompleteStream": {
+    "message": "ストリームを完全には保存できませんでした"
+  },
+  "incompleteXhr": {
+    "message": "XMLHttpRequest の応答を完全には保存できませんでした"
+  },
+  "fallbackFormat": {
+    "message": "応答を処理できませんでした。接続とサービスの状態を確認してください。"
+  }
+}

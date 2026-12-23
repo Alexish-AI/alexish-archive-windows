@@ -1,0 +1,203 @@
+{
+  "extensionName": {
+    "message": "Alexish AI · Chat-Archiv (Vorschau)"
+  },
+  "extensionDescription": {
+    "message": "Lokales Archiv. Automatische Anfragen an Claude und ChatGPT sind deaktiviert. Passives Erfassen erfordert eine separate Zustimmung."
+  },
+  "actionTitle": {
+    "message": "Alexish AI · Archiv konfigurieren"
+  },
+  "title": {
+    "message": "Mit dem Archiv verbinden"
+  },
+  "intro": {
+    "message": "Erstelle für jeden Dienst einen separaten Sammler-Schlüssel mit Schreibzugriff auf die passende Sammlung. Für Claude und ChatGPT nutze den offiziellen Export und importiere die ZIP-Datei in das Archiv. Automatische Anfragen an diese Websites sind deaktiviert."
+  },
+  "origin": {
+    "message": "Ursprung der Erweiterung"
+  },
+  "source": {
+    "message": "Dienst"
+  },
+  "address": {
+    "message": "Adresse des lokalen Archivs"
+  },
+  "key": {
+    "message": "Sammler-Schlüssel"
+  },
+  "account": {
+    "message": "Kontoname im Archiv"
+  },
+  "defaultAccount": {
+    "message": "Hauptkonto"
+  },
+  "enabled": {
+    "message": "Daten speichern, die bei der normalen Nutzung der Website anfallen (passives Erfassen)"
+  },
+  "consent": {
+    "message": "Mir ist klar, dass der Dienst das passive Erfassen nicht bestätigt hat und mein Konto gesperrt werden kann. Ich aktiviere diesen Modus ausdrücklich."
+  },
+  "initialHistory": {
+    "message": "Älteren Verlauf langsam erfassen"
+  },
+  "behavior": {
+    "message": "Automatisches Erfassen des Verlaufs, erneutes Lesen und Datei-Downloads sind für ChatGPT und Claude deaktiviert. Prüfe vor der Nutzung die Bedingungen anderer Dienste. Bei unbekanntem Format pausiert das Erfassen. Die Abdeckung hängt von den im Browser verfügbaren Daten ab."
+  },
+  "save": {
+    "message": "Verbindung speichern"
+  },
+  "resume": {
+    "message": "Nach Prüfung der Website fortsetzen"
+  },
+  "pair": {
+    "message": "Archivverbindung anfordern"
+  },
+  "pairHint": {
+    "message": "Gib die Archivadresse und den Kontonamen ein und fordere eine Verbindung an. Öffne im Archiv Verbindungen und bestätige die gewünschten Dienste."
+  },
+  "localAddress": {
+    "message": "Gib die lokale Archivadresse unter http://127.0.0.1 an."
+  },
+  "accountRequired": {
+    "message": "Gib einen Kontonamen ein."
+  },
+  "pairFailed": {
+    "message": "Das Archiv hat die Anfrage abgelehnt ($1)."
+  },
+  "pairPending": {
+    "message": "Warte auf Freigabe im Archiv unter Verbindungen."
+  },
+  "pairExpired": {
+    "message": "Die Verbindungsanfrage ist abgelaufen. Fordere die Verbindung erneut an."
+  },
+  "pairRejected": {
+    "message": "Die Verbindung wurde im Archiv abgelehnt."
+  },
+  "pairReady": {
+    "message": "Die Verbindung ist bereit. Nutze für Claude und ChatGPT den offiziellen Export. Passives Erfassen wird separat in den Erweiterungseinstellungen aktiviert."
+  },
+  "consentRequired": {
+    "message": "Bestätige die Warnung zur Kontosperrung, um passives Erfassen zu aktivieren. Der offizielle Export funktioniert ohne passives Erfassen."
+  },
+  "keyError": {
+    "message": "Prüfe den Schlüssel und füge den Ursprung der Erweiterung in den Archiveinstellungen hinzu."
+  },
+  "collectionDenied": {
+    "message": "Der Schlüssel erlaubt keinen Zugriff auf die Sammlung $1."
+  },
+  "separateProfile": {
+    "message": "Nutze für ein anderes Konto ein separates Browserprofil, damit gespeicherte Warteschlangen getrennt bleiben."
+  },
+  "restrictedNotice": {
+    "message": "Automatische Anfragen an $1 sind deaktiviert. Nutze den offiziellen Export. Passives Erfassen erfordert eine separate Zustimmung. Der Dienst hat die Erlaubnis nicht bestätigt und kann das Konto sperren."
+  },
+  "sourceStatus": {
+    "message": "Dienst: $1"
+  },
+  "savedChats": {
+    "message": "Gespeicherte Chats: $1 / $2 ($3)"
+  },
+  "enumerated": {
+    "message": "Liste geprüft"
+  },
+  "discovered": {
+    "message": "bisher gefunden"
+  },
+  "pendingFiles": {
+    "message": "Unbestätigte Originaldateien: $1"
+  },
+  "queued": {
+    "message": "Warten auf Sendung an das Archiv: $1"
+  },
+  "noLimits": {
+    "message": "Keine Einschränkungen"
+  },
+  "pausedUntil": {
+    "message": "Pausiert bis $1"
+  },
+  "notStarted": {
+    "message": "Das Erfassen wurde für diesen Dienst nicht gestartet"
+  },
+  "networkError": {
+    "message": "Das lokale Archiv ist nicht erreichbar."
+  },
+  "browserCheck": {
+    "message": "Die Website verlangt eine Browserprüfung"
+  },
+  "formatChanged": {
+    "message": "Das Quellformat hat sich geändert und benötigt einen aktualisierten Adapter"
+  },
+  "accessCheck": {
+    "message": "Melde dich an oder prüfe den Zugriff"
+  },
+  "unavailableChats": {
+    "message": "Einige Chats sind an der Quelle nicht verfügbar"
+  },
+  "rateLimited": {
+    "message": "Anfragefrequenz begrenzt"
+  },
+  "requestFailed": {
+    "message": "Anfrage fehlgeschlagen: $1"
+  },
+  "pauseActive": {
+    "message": "Die Quelle ist weiterhin pausiert"
+  },
+  "historyUnverified": {
+    "message": "Die anfängliche Verlaufserfassung ist unbestätigt. Verfügbare neue Antworten werden als Beobachtungen gespeichert."
+  },
+  "accountChanged": {
+    "message": "Das Website-Konto hat sich geändert. Nutze für das andere Konto ein separates Browserprofil."
+  },
+  "captureStopped": {
+    "message": "$1: Konto geändert; neues Erfassen gestoppt"
+  },
+  "archiveHttp": {
+    "message": "Archiv: HTTP $1"
+  },
+  "unknownSource": {
+    "message": "Unbekannte Quelle"
+  },
+  "invalidChunk": {
+    "message": "Ungültiger Dateiteil"
+  },
+  "invalidFile": {
+    "message": "Ungültige Datei"
+  },
+  "invalidStream": {
+    "message": "Ungültiger Stream"
+  },
+  "lostChunk": {
+    "message": "Ein Dateiteil fehlt in der Warteschlange"
+  },
+  "uploadOffset": {
+    "message": "Das Archiv hat den genauen Versatz des Teils nicht bestätigt"
+  },
+  "fileNotConfirmed": {
+    "message": "Das Archiv hat nicht bestätigt, dass die Datei gespeichert wurde"
+  },
+  "messageNotConfirmed": {
+    "message": "Das Archiv hat nicht bestätigt, dass die Nachrichten gespeichert wurden"
+  },
+  "noFileMetadata": {
+    "message": "Dateimetadaten fehlen"
+  },
+  "fileTooLarge": {
+    "message": "Die Datei überschreitet 4 GiB"
+  },
+  "shortFile": {
+    "message": "Die Website hat eine unvollständige Datei gesendet"
+  },
+  "missingAddress": {
+    "message": "Die Dateiadresse fehlt"
+  },
+  "incompleteStream": {
+    "message": "Der Stream konnte nicht vollständig gespeichert werden"
+  },
+  "incompleteXhr": {
+    "message": "Die XMLHttpRequest-Antwort konnte nicht vollständig gespeichert werden"
+  },
+  "fallbackFormat": {
+    "message": "Die Antwort konnte nicht verarbeitet werden. Prüfe Verbindung und Dienststatus."
+  }
+}

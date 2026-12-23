@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="ru" data-theme="system">
+<head>
+ <meta charset="utf-8">
+ <meta name="viewport" content="width=device-width, initial-scale=1">
+ <title>Alexish Archive</title>
+ <link rel="icon" href="/favicon.ico" type="image/x-icon">
+ <link rel="stylesheet" href="workspace.css">
+ <link rel="stylesheet" href="import-conflicts.css">
+ <link rel="stylesheet" href="workspace-help.css">
+ <link rel="stylesheet" href="chat-view.css">
+ <link rel="stylesheet" href="vendor/katex/katex.min.css">
+ <script src="vendor/markdown-it.min.js" defer></script>
+ <script src="vendor/purify.min.js" defer></script>
+ <script src="vendor/katex/katex.min.js" defer></script>
+ <script src="vendor/katex/contrib/auto-render.min.js" defer></script>
+ <script src="workspace.js" type="module"></script>
+</head>
+<body>
+ <nav id="primary-navigation" class="primary-navigation" aria-label="Разделы архива"></nav>
+ <div class="workspace-main">
+  <div id="notice" role="status" hidden></div>
+  <main id="workspace-views"></main>
+ </div>
+<dialog id="settings-dialog"><form id="settings-form"><div class="dialog-heading"><h2>Настройки архива</h2><button type="button" data-close>×</button></div><p>Все данные остаются на этом компьютере. Сбор работает и при закрытой вкладке.</p><label>Браузер архива<select name="viewerBrowser" aria-describedby="viewer-browser-hint"></select></label><p class="muted" id="viewer-browser-hint">Выбор действует со следующего открытия архива.</p><label>Папка Codex<input name="codexRoot" placeholder="Папка .codex (пусто — сбор выключен)"></label><button type="button" data-browse="codexRoot">Выбрать папку Codex</button><label>Папка резервных копий<input name="backupDirectory" placeholder="Желательно на другом физическом носителе"></label><button type="button" data-browse="backupDirectory">Выбрать папку копий</button><label>Адрес расширения<input name="extensionOrigin" placeholder="chrome-extension://…"></label><label class="check"><input type="checkbox" name="autostart">Запускать при входе в Windows в свёрнутом виде</label><div class="actions"><button type="button" id="backup-now">Сделать резервную копию</button><button type="button" id="restore-open">Восстановить копию</button><button class="primary" type="submit">Сохранить</button></div><p class="muted">Автозагрузка включается только после твоего сохранения настроек. Просмотрщик автоматически не открывается.</p></form></dialog>
+<dialog id="status-dialog" aria-labelledby="status-heading"><div class="dialog-heading"><h2 id="status-heading">Состояние записи</h2><button data-close>×</button></div><div id="status-content"></div></dialog>
+<dialog id="import-dialog"><form id="import-form"><div class="dialog-heading"><h2>Импорт выгрузки</h2><button type="button" data-close>×</button></div><label>Источник<select name="source"><option>ChatGPT</option><option>Claude</option><option>DeepSeek</option><option>Gemini</option><option>Grok</option><option>Archive</option></select></label><label>Аккаунт<input name="account" maxlength="256" required></label><label>Файл ZIP или JSON<input name="file" type="file" accept=".zip,.json,application/json,application/zip" required></label><p>Для DeepSeek выбери ZIP версии 3, для Gemini — ZIP Google Takeout с историей действий в HTML на русском языке. Из Takeout сохраняется только раздел Gemini. Для Grok выбери ZIP xAI. В архив попадут история и файлы без данных авторизации и оплаты. Для каждого аккаунта используй отдельное постоянное название.</p><div id="import-progress" aria-live="polite"></div><button type="submit" class="primary">Импортировать</button></form></dialog>
+<dialog id="connections-dialog"><div class="dialog-heading"><h2>Подключения</h2><button data-close>×</button></div><div id="profile-list"></div><form id="profile-form"><label>Название<input name="name" required placeholder="Например, Hermes"></label><label>Тип<select name="kind"><option value="agent">Модель / агент</option><option value="collector">Расширение / сборщик</option></select></label><fieldset><legend>Разрешённые коллекции чтения</legend><div id="profile-collections"></div></fieldset><label>Коллекция для новых чатов<select name="writeCollection"><option value="">Запись запрещена</option></select></label><button class="primary" type="submit">Создать подключение</button></form><div id="new-token" hidden><p>Ключ показывается один раз. Скопируй его в настройки клиента или расширения.</p><textarea readonly aria-label="Ключ подключения"></textarea><button id="copy-token">Скопировать</button></div></dialog>
+<dialog id="edit-dialog"><form id="edit-form"><div class="dialog-heading"><h2>Рабочая версия</h2><button type="button" data-close>×</button></div><p>Оригинал и предыдущие правки сохранятся.</p><textarea name="text" rows="14"></textarea><button class="primary" type="submit">Сохранить правку</button></form></dialog>
+<dialog id="restore-dialog"><form id="restore-form"><div class="dialog-heading"><h2>Восстановить копию</h2><button type="button" data-close>×</button></div><p>Копия откроется как отдельный архив в новой пустой папке. Текущие данные сохранятся. Старые ключи моделей будут отключены.</p><label>Резервная копия<select name="backup" required></select></label><button type="button" id="restore-sftp" hidden>Загрузить список SFTP</button><label>Новая папка<input name="target" required></label><button type="button" id="restore-folder">Выбрать папку</button><div class="actions"><button class="primary" type="submit">Восстановить и открыть</button></div></form></dialog>
+</body>
+</html>

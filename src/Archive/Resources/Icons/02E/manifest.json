@@ -1,0 +1,86 @@
+{
+  "design": "02E",
+  "palette": {
+    "blue": "#2868C6",
+    "graphite": "#242B35",
+    "tray_on_dark": "#F5F7FA"
+  },
+  "app_icon": "AlexishArchive.ico",
+  "installer_icon": "installer.ico",
+  "tray_icons": {
+    "light_background": "tray-light.ico",
+    "dark_background": "tray-dark.ico"
+  },
+  "png_sizes": {
+    "app": [
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      56,
+      64,
+      72,
+      80,
+      96,
+      128,
+      192,
+      256,
+      512,
+      1024
+    ],
+    "tray": [
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      48,
+      64
+    ]
+  },
+  "ico_sizes": {
+    "app": [
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      44,
+      48,
+      56,
+      64,
+      72,
+      80,
+      96,
+      128,
+      192,
+      256
+    ],
+    "tray": [
+      16,
+      20,
+      24,
+      28,
+      32,
+      36,
+      40,
+      48,
+      64
+    ]
+  },
+  "optical_masters": [
+    16,
+    20,
+    24,
+    128
+  ]
+}

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alexish AI</title>
+  <link rel="stylesheet" href="options.css">
+  <script type="module" src="options.js"></script>
+</head>
+<body>
+<main>
+  <h1 data-message="title"></h1>
+  <p data-message="intro"></p>
+  <p><span data-message="origin"></span> · <code id="origin"></code></p>
+  <form>
+    <p data-message="pairHint"></p>
+    <button id="pair" type="button" data-message="pair"></button>
+    <label><span data-message="source"></span>
+      <select name="source"><option>ChatGPT</option><option>Claude</option><option>Grok</option><option>Kimi</option><option>DeepSeek</option><option>Gemini</option></select>
+    </label>
+    <p id="collection-notice" role="note"></p>
+    <label><span data-message="address"></span><input name="url" required placeholder="http://127.0.0.1:…"></label>
+    <label><span data-message="key"></span><input name="token" type="password" required autocomplete="off"></label>
+    <label><span data-message="account"></span><input name="account" required></label>
+    <label><input name="enabled" type="checkbox"> <span data-message="enabled"></span></label>
+    <label id="capture-consent" hidden><input name="captureConsent" type="checkbox"> <span data-message="consent"></span></label>
+    <label><input name="initialHistory" type="checkbox"> <span data-message="initialHistory"></span></label>
+    <p data-message="behavior"></p>
+    <button type="submit" data-message="save"></button>
+  </form>
+  <button id="resume" type="button" data-message="resume"></button>
+  <pre id="status" role="status"></pre>
+</main>
+</body>
+</html>
