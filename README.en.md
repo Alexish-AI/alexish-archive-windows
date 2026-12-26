@@ -6,11 +6,15 @@
 
 Find a conversation even when you can only remember a phrase and have forgotten which AI service you used. Alexish Archive keeps your conversations on your PC. Search across services, open a result in context, follow alternate replies and review saved attachments. You can still read imported conversations if you lose access to the original account.
 
+**[Download for Windows x64](https://github.com/Alexish-AI/alexish-archive-windows/releases/download/v1.0.0/Alexish-Archive-1.0.0-setup.exe)** · [Release 1.0.0](https://github.com/Alexish-AI/alexish-archive-windows/releases/tag/v1.0.0) · [SHA-256](https://github.com/Alexish-AI/alexish-archive-windows/releases/download/v1.0.0/SHA256.txt) · [Discussions](https://github.com/Alexish-AI/alexish-archive-windows/discussions)
+
+Only the EXE is needed to install the app. The installer is unsigned. Check its SHA-256 before running it.
+
 ![The conversation list and reader with sample conversations](docs/showcase/chats-en.png)
 
 ## From a download to your first search
 
-1. Download `Alexish-Archive-1.0.0-setup.exe` and `SHA256.txt` from [Releases](https://github.com/Alexish-AI/alexish-archive/releases). You can leave the source code and browser extension for later.
+1. Download `Alexish-Archive-1.0.0-setup.exe` and `SHA256.txt` from [Releases](https://github.com/Alexish-AI/alexish-archive-windows/releases). You can leave the source code and browser extension for later.
 2. Check the installer hash using the command below. Run the installer as your Windows user, choose your language and select the program folder. In the setup wizard, create your archive in a separate empty folder. You can finish the optional steps later.
 3. Request an official export from your AI provider. In **Settings → Import and collection**, select **Import export**, choose the source and open your export. If the file contains no account identifier, give that account a name and use the same name for future imports.
 4. When the import finishes, search for a phrase you remember. Open the conversation and use **+** and **−** to adjust the text size. Press **F1** for offline help.
@@ -70,6 +74,6 @@ Building the installer also requires PostgreSQL 18.6 for Windows and NSIS 3.13. 
 
 ## Feedback and licensing
 
-[Report an issue](https://github.com/Alexish-AI/alexish-archive/issues) with your Windows version, app version, steps to reproduce and expected result. Remove personal conversations, names, credentials and local paths from examples. For sensitive reports, email [contact@alexish.ru](mailto:contact@alexish.ru). Please keep your archive private.
+[Report an issue](https://github.com/Alexish-AI/alexish-archive-windows/issues) with your Windows version, app version, steps to reproduce and expected result. Remove personal conversations, names, credentials and local paths from examples. For sensitive reports, email [contact@alexish.ru](mailto:contact@alexish.ru). Please keep your archive private.
 
 Copyright © 2026 Alexish AI. The code is available under the [MIT license](LICENSE). Your conversations remain yours. See [third-party notices](THIRD-PARTY-NOTICES.md) for dependency licenses.
